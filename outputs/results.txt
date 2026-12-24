@@ -1,0 +1,24 @@
+Test loans: 173,949
+
+                     ROC AUC  Average precision
+Interest rate only    0.6711             0.3924
+Logistic regression   0.6978             0.4296
+XGBoost               0.7132             0.4510
+
+Cut-off: 0.199
+
+              precision    recall  f1-score   support
+
+        paid       0.84      0.70      0.77    129720
+     default       0.41      0.60      0.48     44229
+
+    accuracy                           0.68    173949
+   macro avg       0.62      0.65      0.62    173949
+weighted avg       0.73      0.68      0.69    173949
+
+
+                  predicted paid  predicted default
+actually paid              91415              38305
+actually default           17847              26382
+
+Average predicted 18.7%, actual 25.4%, Brier score 0.1740
